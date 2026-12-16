@@ -844,7 +844,7 @@ footer.colophon {
   .index-header { flex-direction: column; align-items: flex-start; gap: 1.25rem; margin-bottom: 2.25rem; }
   .index-count { text-align: left; }
   .index-count strong { font-size: 2rem; }
-  /* 3 + 2 balanced wrap, no orphan pill (same pattern as the nav) */
+  /* 3 + 3 balanced wrap, no orphan pill */
   .index-filters { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.4rem; margin-bottom: 1.75rem; }
   .filter-pill { font-size: 0.62rem; letter-spacing: 0.1em; padding: 0.4rem 0.7rem; }
   .specimen-links { gap: 0.6rem 1.1rem; }
@@ -888,18 +888,18 @@ footer.colophon {
 <!-- Top ticker -->
 <div class="ticker">
   <div class="ticker-track">
-    <span><span class="dot dot-live"></span>Currently shipping: Scrib, Toodle, DesignPin, AI for Breakfast</span>
-    <span><span class="dot"></span>Building: Ishaara</span>
+    <span><span class="dot dot-live"></span>Currently shipping: Scrib</span>
+    <span><span class="dot"></span>Building: Duzo, Ishaara, Toodle</span>
     <span><span class="dot"></span>Open for AI consulting work</span>
     <span><span class="dot"></span>Based in Mumbai</span>
-    <span><span class="dot"></span>Small team, big swings</span>
-    <span><span class="dot"></span>Nine products in flight</span>
-    <span><span class="dot dot-live"></span>Currently shipping: Scrib, Toodle, DesignPin, AI for Breakfast</span>
-    <span><span class="dot"></span>Building: Ishaara</span>
+    <span><span class="dot"></span>Small lab, big swings</span>
+    <span><span class="dot"></span>Eight products in flight</span>
+    <span><span class="dot dot-live"></span>Currently shipping: Scrib</span>
+    <span><span class="dot"></span>Building: Duzo, Ishaara, Toodle</span>
     <span><span class="dot"></span>Open for AI consulting work</span>
     <span><span class="dot"></span>Based in Mumbai</span>
-    <span><span class="dot"></span>Small team, big swings</span>
-    <span><span class="dot"></span>Nine products in flight</span>
+    <span><span class="dot"></span>Small lab, big swings</span>
+    <span><span class="dot"></span>Eight products in flight</span>
   </div>
 </div>
 
@@ -917,7 +917,7 @@ footer.colophon {
 
 <!-- Hero -->
 <section class="hero" id="top">
-  <div class="marginalia right">me, plus a small team of AI buffs</div>
+  <div class="marginalia right">a one person operation, mostly</div>
   <div class="marginalia r2">try things. ship some. learn from all.</div>
 
   <div class="hero-meta fade-up">
@@ -976,10 +976,10 @@ footer.colophon {
   <div class="index-header">
     <div>
       <div class="section-label">§ 02 / Specimen catalogue</div>
-      <h2>Things we are working on, and one we <em>retired</em>.</h2>
+      <h2>Things we are working on, and the ones we <em>retired</em>.</h2>
     </div>
     <div class="index-count">
-      <strong>09</strong>
+      <strong>08</strong>
       Products in flight
     </div>
   </div>
@@ -988,6 +988,7 @@ footer.colophon {
     <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All</button>
     <button type="button" class="filter-pill" data-filter="live" aria-pressed="false">Live</button>
     <button type="button" class="filter-pill" data-filter="building" aria-pressed="false">Building</button>
+    <button type="button" class="filter-pill" data-filter="planned" aria-pressed="false">Planned</button>
     <button type="button" class="filter-pill" data-filter="exploring" aria-pressed="false">Exploring</button>
     <button type="button" class="filter-pill" data-filter="sunset" aria-pressed="false">Sunset</button>
   </div>
@@ -1002,58 +1003,37 @@ footer.colophon {
       </div>
       <h3>Scrib</h3>
       <p class="tagline">Every Indian language, transcribed.</p>
-      <p class="desc">An AI transcription tool that turns speech into accurate text across 22 Indian languages. Built for teams and creators who need reliable transcription beyond English.</p>
+      <p class="desc">An AI transcription tool that turns speech into accurate text across 22 Indian languages. Built for teams and creators who need reliable transcription beyond English. 1,100+ customers on board before the official launch.</p>
       <p class="specimen-vision">Someone speaks, someone listens, someone writes it down, and still most of it is lost. Conversations carry the real decisions, the real ideas, the real work, and they vanish the moment they end. We turn the voices around you into a lasting, searchable memory for everyone who shares them. Not a notebook for one mind, but a memory for the many.</p>
       <div class="specimen-meta">
         <span class="chip">AI</span>
         <span class="chip">Transcription</span>
         <span class="chip">Live</span>
       </div>
-      <a class="specimen-link" href="https://scrib.now" target="_blank" rel="noopener">scrib.now →</a>
+      <a class="specimen-link" href="https://scrib.now" target="_blank" rel="noopener">Try now →</a>
     </article>
 
-    <!-- Toodle -->
+    <!-- Duzo -->
     <article class="specimen">
       <div class="specimen-header">
         <span class="specimen-num">No. 02</span>
-        <span class="stamp live">Live • Beta</span>
+        <span class="stamp building">Building</span>
       </div>
-      <h3>Toodle</h3>
-      <p class="tagline">Start doing. Joyfully.</p>
-      <p class="desc">A task manager for people who do not want a task manager. Three priority lanes, themes that do not look corporate, and a Done tab that actually feels good. 50+ beta testers. Android APK live, iOS coming.</p>
+      <h3>Duzo</h3>
+      <p class="tagline">Every restaurant, agent ready.</p>
+      <p class="desc">Plug and play AI agents that make restaurants agent ready: take orders, talk to guests, and run the business through the systems they already use. Built so restaurants meet AI agents directly instead of paying commissions for discovery. Prototype ready, now in build.</p>
       <div class="specimen-meta">
-        <span class="chip">Mobile</span>
-        <span class="chip">Productivity</span>
-        <span class="chip">Beta</span>
+        <span class="chip">AI Agents</span>
+        <span class="chip">Restaurants</span>
+        <span class="chip">Voice</span>
       </div>
-      <div class="specimen-links">
-        <a class="specimen-link" href="https://toodle.life" target="_blank" rel="noopener">toodle.life →</a>
-        <a class="specimen-link" href="https://bit.ly/3ORdTms" target="_blank" rel="noopener">Get the APK →</a>
-      </div>
-    </article>
-
-    <!-- DesignPin -->
-    <article class="specimen">
-      <div class="specimen-header">
-        <span class="specimen-num">No. 03</span>
-        <span class="stamp live">Live</span>
-      </div>
-      <h3>DesignPin</h3>
-      <p class="tagline">Pin comments to prototypes.</p>
-      <p class="desc">A web app for reviewing HTML prototypes with comment pins, version history, and AI summaries.</p>
-      <div class="specimen-meta">
-        <span class="chip">Tool</span>
-        <span class="chip">B2B</span>
-        <span class="chip">AI</span>
-        <span class="chip">Live</span>
-      </div>
-      <a class="specimen-link" href="https://designpin.pro" target="_blank" rel="noopener">designpin.pro →</a>
+      <span class="specimen-link disabled">Prototype ready</span>
     </article>
 
     <!-- Ishaara -->
     <article class="specimen">
       <div class="specimen-header">
-        <span class="specimen-num">No. 04</span>
+        <span class="specimen-num">No. 03</span>
         <span class="stamp building">Building</span>
       </div>
       <h3>Ishaara</h3>
@@ -1067,10 +1047,47 @@ footer.colophon {
       <span class="specimen-link disabled">In build</span>
     </article>
 
-    <!-- AdLoop -->
+    <!-- Toodle -->
+    <article class="specimen">
+      <div class="specimen-header">
+        <span class="specimen-num">No. 04</span>
+        <span class="stamp building">Building</span>
+      </div>
+      <h3>Toodle</h3>
+      <p class="tagline">Start doing. Joyfully.</p>
+      <p class="desc">Found its first users, then watched them drift. The numbers told the truth, so Toodle is back on the bench for a rethink and a rework.</p>
+      <div class="specimen-meta">
+        <span class="chip">Mobile</span>
+        <span class="chip">Productivity</span>
+        <span class="chip">Beta</span>
+      </div>
+      <div class="specimen-links">
+        <a class="specimen-link" href="https://toodle.life" target="_blank" rel="noopener">toodle.life →</a>
+        <a class="specimen-link" href="https://bit.ly/3ORdTms" target="_blank" rel="noopener">Get the APK →</a>
+      </div>
+    </article>
+
+    <!-- AI for Breakfast -->
     <article class="specimen">
       <div class="specimen-header">
         <span class="specimen-num">No. 05</span>
+        <span class="stamp planned">Planned</span>
+      </div>
+      <h3>AI for Breakfast</h3>
+      <p class="tagline">AI, served fresh.</p>
+      <p class="desc">An initiative to teach what I learn while building AI and with AI. Short, practical lessons for operators and builders, not researchers.</p>
+      <div class="specimen-meta">
+        <span class="chip">Education</span>
+        <span class="chip">Content</span>
+        <span class="chip">Community</span>
+      </div>
+      <span class="specimen-link disabled">Coming soon</span>
+    </article>
+
+    <!-- AdLoop -->
+    <article class="specimen">
+      <div class="specimen-header">
+        <span class="specimen-num">No. 06</span>
         <span class="stamp exploring">Exploring</span>
       </div>
       <h3>AdLoop</h3>
@@ -1082,23 +1099,6 @@ footer.colophon {
         <span class="chip">Automation</span>
       </div>
       <span class="specimen-link disabled">In design</span>
-    </article>
-
-    <!-- AI for Breakfast -->
-    <article class="specimen">
-      <div class="specimen-header">
-        <span class="specimen-num">No. 06</span>
-        <span class="stamp live">Live</span>
-      </div>
-      <h3>AI for Breakfast</h3>
-      <p class="tagline">AI, served fresh.</p>
-      <p class="desc">An initiative to teach what I learn while building AI and with AI. Short, practical lessons for operators and builders, not researchers.</p>
-      <div class="specimen-meta">
-        <span class="chip">Education</span>
-        <span class="chip">Content</span>
-        <span class="chip">Community</span>
-      </div>
-      <a class="specimen-link" href="https://www.aiforbreakfast.app" target="_blank" rel="noopener">aiforbreakfast.app →</a>
     </article>
 
     <!-- MumbaiFixit -->
@@ -1114,8 +1114,9 @@ footer.colophon {
         <span class="chip">Civic Tech</span>
         <span class="chip">Open Data</span>
         <span class="chip">Mumbai</span>
+        <span class="chip">Open Source</span>
       </div>
-      <span class="specimen-link disabled">Research stage</span>
+      <span class="specimen-link disabled">Open source soon</span>
     </article>
 
     <!-- GroundTruth -->
@@ -1131,25 +1132,26 @@ footer.colophon {
         <span class="chip">PropTech</span>
         <span class="chip">Data</span>
         <span class="chip">AI</span>
+        <span class="chip">Open Source</span>
       </div>
-      <span class="specimen-link disabled">Surveying</span>
+      <span class="specimen-link disabled">Open source soon</span>
     </article>
 
-    <!-- Open OS -->
+    <!-- DesignPin -->
     <article class="specimen">
       <div class="specimen-header">
         <span class="specimen-num">No. 09</span>
-        <span class="stamp exploring">Exploring</span>
+        <span class="stamp sunset">Sunset</span>
       </div>
-      <h3>Open OS</h3>
-      <p class="tagline">One login, every tool.</p>
-      <p class="desc">A hosted home for AI tools that kill repetitive weekly work for small businesses. One login, all your tools in one place, built tab by tab. Scrib and DesignPin are the first residents; the next tools come from grinds real teams surface.</p>
+      <h3>DesignPin</h3>
+      <p class="tagline">Pin comments to prototypes.</p>
+      <p class="desc">A prototype review tool that worked, until Claude and OpenAI shipped the same capability natively. A solo tool cannot outrun a platform feature. Retired with the lesson: never build where the platforms are one release away.</p>
       <div class="specimen-meta">
-        <span class="chip">Platform</span>
-        <span class="chip">SaaS</span>
-        <span class="chip">Small Business</span>
+        <span class="chip">Tool</span>
+        <span class="chip">B2B</span>
+        <span class="chip">AI</span>
       </div>
-      <span class="specimen-link disabled">Opening soon</span>
+      <span class="specimen-link disabled">Retired 2026</span>
     </article>
 
     <!-- My Reel Studio -->
@@ -1212,8 +1214,8 @@ footer.colophon {
   <div class="builder-content">
     <div class="section-label">§ 04 / The builder</div>
     <h2 style="margin-top:1rem;">Hi, I am <em>Omprakash Jha</em>.</h2>
-    <p>I run SmartBozo Labs with a small team: five to six tech and AI buffs, and one researcher. Behind it sit 14+ years across startups, corporates, and a business of my own. Procurement, sales, strategy. Manufacturing, home appliances, tech, food. The last five were at <strong>Rebel Foods</strong>, where I ended as Chief of Staff, leading work across Strategic Initiatives, Customer Experience, and India / MENA / UK businesses.</p>
-    <p>Today I split my time between <strong>consulting</strong> for companies on AI and operations, and <strong>building</strong> small products under this lab with the team. Some are tools I wished existed. Others are bets on where things are going. All of them are excuses to keep my hands in the work.</p>
+    <p>I run SmartBozo Labs alone, mostly. Behind it sit 14+ years across startups, corporates, and a business of my own. Procurement, sales, strategy. Manufacturing, home appliances, tech, food. The last five were at <strong>Rebel Foods</strong>, where I ended as Chief of Staff, leading work across Strategic Initiatives, Customer Experience, and India / MENA / UK businesses.</p>
+    <p>Today I split my time between <strong>consulting</strong> for companies on AI and operations, and <strong>building</strong> small products under this lab. Some are tools I wished existed. Others are bets on where things are going. All of them are excuses to keep my hands in the work.</p>
     <p>If you are exploring an AI initiative, building a product, or just want to talk shop, I would love to hear from you.</p>
     <div class="builder-stats">
       <div class="stat">
@@ -1221,7 +1223,7 @@ footer.colophon {
         <div class="label">Years across industries</div>
       </div>
       <div class="stat">
-        <div class="num">09</div>
+        <div class="num">08</div>
         <div class="label">Active products</div>
       </div>
       <div class="stat">
@@ -1240,14 +1242,14 @@ footer.colophon {
     <p class="contact-tag">Consulting briefs, product collaborations, lab visits, hello notes. All welcome.</p>
 
     <div class="cta-row">
-      <a class="btn primary" href="mailto:hello@smartbozo.com">Email the lab →</a>
+      <a class="btn primary" href="mailto:opjha.builds@gmail.com">Email the lab →</a>
       <a class="btn" href="https://wa.me/917977047646" target="_blank" rel="noopener">WhatsApp us</a>
     </div>
 
     <div class="contact-grid" style="margin-top:4rem;">
       <div class="contact-block">
         <div class="label">Email</div>
-        <a href="mailto:hello@smartbozo.com">hello@smartbozo.com</a>
+        <a href="mailto:opjha.builds@gmail.com">opjha.builds@gmail.com</a>
       </div>
       <div class="contact-block">
         <div class="label">WhatsApp</div>
@@ -1264,7 +1266,7 @@ footer.colophon {
     </div>
 
     <footer class="colophon">
-      <div>© 2026 SmartBozo Labs. Built with care, in Mumbai.</div>
+      <div>© 2026 SmartBozo Labs. Operated by Omprakash Jha. Built with care, in Mumbai.</div>
       <div>Vol. 02 / Issue 04 / Independent AI Lab</div>
     </footer>
   </div>
@@ -1312,7 +1314,7 @@ if (filterBar) {
     const visible = specimens.filter(el => !el.classList.contains('is-filtered-out'));
     visible.forEach((el, i) => {
       el.classList.add(i % 2 === 0 ? 'is-left' : 'is-right');
-      if (i >= visible.length - 2) el.classList.add('is-last-two');
+      if (i >= visible.length - (visible.length % 2 || 2)) el.classList.add('is-last-two');
       if (i === visible.length - 1) el.classList.add('is-last');
     });
   }
